@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="MarkdownSnippets.MsBuild" Version="31.0.0" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.195" />
     <PackageVersion Include="RavenDB.Client" Version="7.2.11" />
     <PackageVersion Include="RavenDB.Embedded" Version="7.2.11" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
